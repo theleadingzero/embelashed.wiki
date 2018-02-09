@@ -1,1 +1,11 @@
 Pure Data (also called Pd) is a programming language where code is written by connecting blocks together to build up a set of instructions. It's a free program to download and you even install in at home by visiting the [Pure Data site](https://puredata.info/).
+
+### 1. Open the Pd Application.
+
+The application icon looks like this:
+![Pd Icon](embelashed/wiki-images/pd-icon.jpg)
+
+It will launch a window that looks like this:
+![Pd window](embelashed/wiki-images/pd-window.jpeg)
+
+This window is where any error messages from Pd or messages you create in your program will be printed.
