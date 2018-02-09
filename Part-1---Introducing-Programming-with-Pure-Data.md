@@ -1,0 +1,1 @@
+Pure Data (also called Pd) is a programming language where code is written by connecting blocks together to build up a set of instructions. It's a free program to download and you even install in at home by visiting the [Pure Data site](https://puredata.info/).
