@@ -3,7 +3,7 @@ Pure Data (also called Pd) is a programming language where code is written by co
 ### 1. Open the Pd Application.
 
 The application icon looks like this:
-![Pd Icon](https://github.com/theleadingzero/embelashed/blob/master/wiki-images/pd-icon.jpeg)
+![Pd Icon](https://github.com/theleadingzero/embelashed/blob/master/wiki-images/pd-icon.jpg)
 
 It will launch a window that looks like this:
 ![Pd window](https://github.com/theleadingzero/embelashed/blob/master/wiki-images/pd-window.jpg)
