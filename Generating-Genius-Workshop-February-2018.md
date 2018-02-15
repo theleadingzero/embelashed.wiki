@@ -2,29 +2,30 @@ Welcome to working with wearable computing using e-textiles!
 
 # Today's Schedule
 
-## 10.00am - 11.15am  Part 1
+## 10:00am - 11:15am  Part 1
 
 * [Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
-* Learn a bit about coding the wearable computer, Bela
+* Learn a bit about designing algorithms.
 
-## 11.15 - 11.25am  BREAK
+## 11:15 - 11:25am  BREAK
 
-## 11.25 am -12.30pm - Part 2
+## 11:25am - 12:30pm - Part 2
 
-* Learning to work with electronics and e-textiles using wearable computer kit & e-textile sensors that respond to different stimuli (such as stretching, touching)
+* Learn to program the wearable computer Bela
+* Connect Bela to sensors and use e-textiles to detect stretching and touching
 
-## 12.30 - 1.15pm LUNCH
+## 12:30 - 1:15pm LUNCH
 
-## 1.15pm - 3.15pm Part 3
+## 1:15pm - 3:15pm Part 3
 
-* Complete Wearable Tech Design challenge: designing exercises for a physiotherapy patient, using wearable computer & e-textiles sensors
+* Complete Wearable Tech Design Challenge: design exercises for a physiotherapy patient using the wearable computer & e-textiles sensors
 
-## 3.15pm Group Presentations
+## 3:15pm Group Presentations
 
 * With judges from EECS at QMUL
 * Small prize awarded to best team design
 
 ## 3.45 Feedback Forms
-* Students to fill out and then GG collect at the end.
+* Students to fill out for Generating Genius
 
 ## 4.00 END
