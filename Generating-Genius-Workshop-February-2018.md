@@ -20,6 +20,7 @@ Welcome to working with wearable computing using e-textiles!
    * Reading in and printing button presses
    * Counting button presses
    * Reading in and printing an analogue sensor
+   * Playing audio file based on analogue sensor
    * Calibrating the range of an analogue sensor
 
 ## 12:30 - 1:15pm LUNCH
