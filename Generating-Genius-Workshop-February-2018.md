@@ -21,7 +21,7 @@ Welcome to working with wearable computing using e-textiles!
    * [Counting button presses](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/button-counter)
    * [Reading in and printing an analogue sensor](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/print-analogue)
    * [Playing audio file based on analogue sensor](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/play-file-threshold)
-   * Calibrating the range of an analogue sensor
+   * [Calibrating the range of an analogue sensor](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/calibrate-analogue)
 
 ## 12:30 - 1:15pm LUNCH
 
