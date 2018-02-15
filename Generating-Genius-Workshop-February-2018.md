@@ -8,6 +8,7 @@ Welcome to working with wearable computing using e-textiles!
 * Learn a bit about designing algorithms:
    * [Counting events](https://github.com/theleadingzero/embelashed/wiki/Counting-Events-with-Pure-Data)
    * [Playing a sound file](https://github.com/theleadingzero/embelashed/wiki/Playing-a-Sound-File-in-Pure-Data)
+   * [Adding an audio filter effect](https://github.com/theleadingzero/embelashed/wiki/Adding-a-Filter-Sound-Effect)
    * [Detecting when above a threshold value](https://github.com/theleadingzero/embelashed/wiki/Playing-a-Sound-File-When-Above-a-Threshold)
 
 ## 11:15 - 11:25am  BREAK
