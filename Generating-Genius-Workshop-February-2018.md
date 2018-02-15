@@ -6,7 +6,7 @@ Welcome to working with wearable computing using e-textiles!
 
 * [Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 * Learn a bit about designing algorithms:
-- [Counting events](https://github.com/theleadingzero/embelashed/wiki/Counting-Events-with-Pure-Data)
+   * [Counting events](https://github.com/theleadingzero/embelashed/wiki/Counting-Events-with-Pure-Data)
 
 ## 11:15 - 11:25am  BREAK
 
