@@ -17,7 +17,7 @@ Welcome to working with wearable computing using e-textiles!
 
 * Learn to program the wearable computer Bela
    * Putting Pure Data code on Bela
-   * Reading in and printing button presses
+   * [Reading in and printing button presses](https://github.com/theleadingzero/embelashed/blob/master/puredata-patches/print-button/_main.pd)
    * Counting button presses
    * Reading in and printing an analogue sensor
    * Playing audio file based on analogue sensor
