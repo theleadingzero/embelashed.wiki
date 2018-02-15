@@ -16,12 +16,16 @@ Welcome to working with wearable computing using e-textiles!
 ## 11:25am - 12:30pm - Part 2
 
 * Learn to program the wearable computer Bela
-* Connect Bela to sensors and use e-textiles to detect stretching and touching
+   * Putting Pure Data code on Bela
+   * Reading in and printing button presses
+   * Counting button presses
+   * Reading in and printing an analogue sensor
+   * Calibrating the range of an analogue sensor
 
 ## 12:30 - 1:15pm LUNCH
 
 ## 1:15pm - 3:15pm Part 3
-
+* Connecting e-textile sensors to detect stretching and touching
 * Complete Wearable Tech Design Challenge: design exercises for a physiotherapy patient using the wearable computer & e-textiles sensors
 
 ## 3:15pm Group Presentations
