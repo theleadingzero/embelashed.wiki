@@ -17,10 +17,10 @@ Welcome to working with wearable computing using e-textiles!
 
 * Learn to program the wearable computer Bela
    * Putting Pure Data code on Bela
-   * [Reading in and printing button presses](https://github.com/theleadingzero/embelashed/blob/master/puredata-patches/print-button/_main.pd)
-   * Counting button presses
-   * Reading in and printing an analogue sensor
-   * Playing audio file based on analogue sensor
+   * [Reading in and printing button presses](https://github.com/theleadingzero/embelashed/blob/master/puredata-patches/print-button)
+   * [Counting button presses](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/button-counter)
+   * [Reading in and printing an analogue sensor](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/print-analogue)
+   * [Playing audio file based on analogue sensor](https://github.com/theleadingzero/embelashed/tree/master/puredata-patches/play-file-threshold)
    * Calibrating the range of an analogue sensor
 
 ## 12:30 - 1:15pm LUNCH
