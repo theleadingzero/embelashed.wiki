@@ -24,6 +24,8 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 # Intro to Pure Data
 [Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
+[Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-aug2018.zip)
+
 # Pure Data on Bela
 [Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
 
