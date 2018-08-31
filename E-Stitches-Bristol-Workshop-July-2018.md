@@ -14,12 +14,12 @@ These are the sensors you can build. You can make as many or as few as you would
 
 [Light sensor](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Light-sensor/Light-instructions.md)
 
-[Piezo vibration or movement sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Piezo/piezo.md)
+[Piezo vibration or movement sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Movement-sensor/movement-instructions.md)
 
-[Reed switch magnetic field sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Reed%20Switch/Reed%20Switch.md)
+[Reed switch magnetic field sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Magnetic-switch/magnetic_instructions.md)
 
-[Velostat pressure sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Velostat/Velostat.md)
+[Velostat pressure sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Pressure-sensor/pressure-instructions.md)
 
-[Paper potentiometer](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Conductive%20paint/conductive%20paint.md)
+[Paper potentiometer](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Slider-sensor/slider-instructions.md)
 
 
