@@ -1,6 +1,6 @@
 This workshop has four parts:
 
-1. The first is a quick design and making activity building a speculative paper prototype of a wearable object that you would like to make with Bela Mini.
+1. As a warm-up (after all, it's a 10am start), the first part is a quick design and making activity building a speculative paper prototype of a wearable object that you would like to make with Bela Mini.
 
 2. Then you will get familiar with the basics of coding with Pure Data.
 
