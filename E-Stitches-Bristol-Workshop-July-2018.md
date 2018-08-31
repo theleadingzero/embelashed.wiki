@@ -12,7 +12,7 @@ Your prototypes and questionnaires will be used along with photos and videos of 
 
 These are the sensors you can build. You can make as many or as few as you would like.
 
-[Light sensor](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/LDR/Light%20Dependent%20Resistor.md)
+[Light sensor](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Light-sensor/Light-instructions.md)
 
 [Piezo vibration or movement sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Piezo/piezo.md)
 
