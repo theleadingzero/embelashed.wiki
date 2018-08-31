@@ -13,6 +13,11 @@ This workshop is part of a research project run by the School of Electronic Engi
 
 **If you are willing for us to capture this data for our research, please be sure to sign one of the consent forms. Likewise, if you would prefer to not be included in photos shown publicly, just let us know.** 
 
+# What is Bela?
+
+# Intro to Pure Data
+
+# Pure Data on Bela
 
 # Sensor Tutorials
 
