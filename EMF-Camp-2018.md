@@ -14,17 +14,19 @@ This workshop is part of a research project run by the School of Electronic Engi
 **If you are willing for us to capture this data for our research, please be sure to sign one of the consent forms. Likewise, if you would prefer to not be included in photos shown publicly, just let us know.** 
 
 # What is Bela?
-Bela is built on top of Beaglebone Black, an embedded Linux platform. In other words, it is a full, small computer, similar to a Raspberry Pi. It is like a laptop without a keyboard, mouse, or screen attached. Bela is a custom operating system and an circuit board which sits on top of the Beaglebone Black.
+[Bela](http://bela.io/) is built on top of Beaglebone Black, an embedded Linux platform. In other words, it is a full, small computer, similar to a Raspberry Pi. It is like a laptop without a keyboard, mouse, or screen attached. Bela is a custom operating system and an circuit board which sits on top of the Beaglebone Black.
 
 There is a now a smaller version of the board called Bela Mini based on the Pocket Beagle. This is what we'll work with today.
 
-(Yes, Bela is a commercial product - you can buy your own here. It started as a research project at Queen Mary University of London.)
+(Yes, Bela is a commercial product - you can buy your own [here](https://shop.bela.io/). It started as a research project at Queen Mary University of London.)
 
 
 # Intro to Pure Data
 [Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
 # Pure Data on Bela
+[Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
+
 
 # Sensor Tutorials
 
