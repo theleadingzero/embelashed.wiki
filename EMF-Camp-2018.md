@@ -40,7 +40,7 @@ These are the sensors you can build. You can make as many or as few as you would
 
 [Light sensor with a light dependent resistor](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Light-sensor/Light-instructions.md)
 
-[Piezo vibration or movement sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Movement-sensor/movement-instructions.md)
+[Piezo vibration or (some) movement sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Vibration-sensor/Vibration-Instructions.md)
 
 [Reed switch magnetic field sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Magnetic-switch/magnetic_instructions.md)
 
