@@ -1,10 +1,10 @@
 This workshop has four parts:
 
-1. As a warm-up, the first part is a quick design and making activity building a speculative paper prototype of a wearable object that you would like to make with Bela Mini.
+1. You will get familiar with the basics of coding with Pure Data.
 
-2. Then you will get familiar with the basics of coding with Pure Data.
+2. Then you will learn how to make different types of paper sensors and attach them to Bela Mini in order to control Pure Data.
 
-3. Then you will learn how to make different types of paper sensors and attach them to Bela Mini in order to control Pure Data.
+3. For those that are interested, you can learn how to use the binaural audio renderer for Bela Mini.
 
 4. The second half of the workshop you will put your new skills into practice and prototype a wearable of your design.
 
@@ -47,3 +47,12 @@ These are the sensors you can build. You can make as many or as few as you would
 [Velostat pressure sensing](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Pressure-sensor/pressure-instructions.md)
 
 [Paper slider](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Slider-sensor/slider-instructions.md)
+
+
+# Using an IMU with Bela
+The [Bela On Ur Head Project](https://github.com/theleadingzero/belaonurhead) has all the source code for the IMU handling.
+
+We will work with the [IMU Synth (Pd) Example](https://github.com/theleadingzero/belaonurhead/tree/master/imu-sine-synth-pd).
+
+# Binaural Audio Rendering on Bela
+The virtual vector-based amplitude panning implementation on Bela was primarily written by Rishi Shukla, with the Pd hooks written by Becky Stewart. The source code can be found on [Github](https://github.com/theleadingzero/belaonurhead/tree/master/virtual-VBAP-pd).
