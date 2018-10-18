@@ -48,6 +48,8 @@ These are the sensors you can build. You can make as many or as few as you would
 
 [Paper slider](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Slider-sensor/slider-instructions.md)
 
+[Push button switch](https://github.com/theleadingzero/embelashed/blob/master/hardware/paper-sensors/Switch/switch-instructions.md}
+
 
 # Using an IMU with Bela
 The [Bela On Ur Head Project](https://github.com/theleadingzero/belaonurhead) has all the source code for the IMU handling.
