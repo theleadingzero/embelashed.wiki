@@ -22,7 +22,7 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 
 
 # Intro to Pure Data
-[Here is how to install Pure and an intro some basic concepts.](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
+[Here is how to install Pure Data and an intro to some basic concepts.](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
 1. [Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
 
