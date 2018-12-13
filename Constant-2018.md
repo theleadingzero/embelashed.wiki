@@ -26,11 +26,11 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 
 1. [Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
 
-2. We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project.
+2. We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project. In a terminal `cd` to the `pure-data-bela-turtorials/externals` folder on your computer.
 
-* `cd` to the pure-data-bela-turtorials/externals folder.
-* connect the Bela to your computer
-* `scp -r ./ root@bela.local:~/Bela/Projects/pd-externals`
+3. Connect the Bela to your computer with the USB cable.
+
+4. `scp -r ./ root@bela.local:~/Bela/Projects/pd-externals`
 
 # Pure Data on Bela
 [Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
