@@ -1,12 +1,12 @@
 This workshop has four parts:
 
-1. You will get familiar with the basics of coding with Pure Data.
+1. You will get familiar with the basics of coding with Pure Data first on the computer, then Bela.
 
-2. Then you will learn how to make different types of paper sensors and attach them to Bela Mini in order to control Pure Data.
+2. Then you will learn how to make different types of paper sensors and attach them to Bela in order to control Pure Data.
 
-3. For those that are interested, you can learn how to use the binaural audio renderer for Bela Mini.
+3. Tomorrow, for those that are interested, you can learn how to use advanced sensor libraries with Bela.
 
-4. The second half of the workshop you will put your new skills into practice and prototype a wearable of your design.
+4. The rest the workshop you will put your new skills into practice and prototype your own design.
 
 
 This workshop is part of a research project run by the School of Electronic Engineering and Computer Science at Queen Mary University of London. Your prototypes and questionnaires will be used along with photos and videos of the workshop to help us better design tutorial materials for makers wanting to work with digital tech. 
@@ -16,7 +16,7 @@ This workshop is part of a research project run by the School of Electronic Engi
 # What is Bela?
 [Bela](http://bela.io/) is built on top of Beaglebone Black, an embedded Linux platform. In other words, it is a full, small computer, similar to a Raspberry Pi. It is like a laptop without a keyboard, mouse, or screen attached. Bela is a custom operating system and an circuit board which sits on top of the Beaglebone Black.
 
-There is a now a smaller version of the board called Bela Mini based on the Pocket Beagle. This is what we'll work with today.
+There is a now a smaller version of the board called Bela Mini based on the Pocket Beagle. 
 
 (Yes, Bela is a commercial product - you can buy your own [here](https://shop.bela.io/). It started as a research project at Queen Mary University of London.)
 
@@ -24,7 +24,13 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 # Intro to Pure Data
 [Introduction to programming with Pure Data](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
-[Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
+1. [Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
+
+2. We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project.
+
+`cd` to the pure-data-bela-turtorials/externals folder.
+connect the Bela to your computer
+`scp -r ./ root@bela.local:~/Bela/Projects/pd-externals`
 
 # Pure Data on Bela
 [Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
