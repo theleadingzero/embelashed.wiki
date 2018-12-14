@@ -24,7 +24,7 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 # Intro to Pure Data
 [Here is how to install Pure Data and an intro to some basic concepts.](https://github.com/theleadingzero/embelashed/wiki/Introducing-Programming-with-Pure-Data)
 
-1. [Download these example patches by clicking here.](https://github.com/theleadingzero/pure-data-bela-tutorials/archive/workshops-october2018.zip)
+1. [Download these example patches by going here and clicking on the Download button.](https://github.com/theleadingzero/pure-data-bela-tutorials/)
 
 2. We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project. In a terminal `cd` to the `pure-data-bela-turtorials/abstractions` folder on your computer.
 
