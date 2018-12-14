@@ -48,7 +48,7 @@ We need to copy the Pd externals to a particular folder on the Bela. That way mu
 3. `scp -r ./ root@bela.local:~/Bela/Projects/pd-externals`
 [Here is the full documentation for building Pure Data patches on Bela](https://github.com/BelaPlatform/Bela/wiki/Running-Puredata-patches-on-Bela). We will be using the IDE (not following the instructions for using Heavy).
 
-Key things to remember:
+## Key things to remember
 * When you create a new project, but sure to say you want it to be a Pure Data project. It defaults to C++ projects which then will ignore any Pure Data patches.
 * The patch needs to be called `_main.pd`. It's highly recommended that you added a comment in the patch to help you identify exactly what that patch is supposed to do. Your computer will start filling up with a multitude of files all called `_main.pd`.
 * Whenever you want to edit the patch, you edit it in Pure Data on your computer, and then you need to upload (or drag and drop) the patch into the Bela IDE in order for those changes to be made on Bela.
