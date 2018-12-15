@@ -33,7 +33,7 @@ From the Floss Manual to Pd:
 * [Frequency](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency)
 * [Additive Synthesis](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
 * [Amplitude Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
-* [Frequency Moduation](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency-modulation)
+* [Frequency Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency-modulation)
 
 # Pure Data on Bela
 We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project. You can do this in two different ways. 
