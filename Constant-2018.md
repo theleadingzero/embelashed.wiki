@@ -32,7 +32,7 @@ From the Floss Manual to Pd:
 * [Oscillators](http://booki.flossmanuals.net/pure-data/audio-tutorials/oscillators)
 * [Frequency](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency)
 * [Additive Synthesis](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
-* [Amplitude Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
+* [Amplitude Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/amplitude-modulation)
 * [Frequency Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency-modulation)
 
 # Pure Data on Bela
