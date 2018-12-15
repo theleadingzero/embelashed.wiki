@@ -26,6 +26,14 @@ There is a now a smaller version of the board called Bela Mini based on the Pock
 
 1. [Download these example patches by going here and clicking on the Download button.](https://github.com/theleadingzero/pure-data-bela-tutorials/)
 
+## Beginning Audio Synthesis with Pure Data
+From the Floss Manual to Pd:
+* [Simple Synthesis](http://booki.flossmanuals.net/pure-data/audio-tutorials/simple-synth)
+* [Oscillators](http://booki.flossmanuals.net/pure-data/audio-tutorials/oscillators)
+* [Frequency](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency)
+* [Additive Synthesis](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
+* [Amplitude Modulation](http://booki.flossmanuals.net/pure-data/audio-tutorials/additive-synthesis)
+* [Frequency Moduation](http://booki.flossmanuals.net/pure-data/audio-tutorials/frequency-modulation)
 
 # Pure Data on Bela
 We need to copy the Pd externals to a particular folder on the Bela. That way multiple projects can use the same core externals without having to add them to each individual project. You can do this in two different ways. 
